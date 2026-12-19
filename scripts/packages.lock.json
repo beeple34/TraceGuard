@@ -1,0 +1,10 @@
+{
+  "coreutils-8.32-5-x86_64.pkg.tar.zst": "62dfee1c39fd15f99c39802b35e82643bc14fffc16d6c76d4001caa385ec77e3",
+  "coreutils-9.0-1-x86_64.pkg.tar.zst": "5f7a90dcd42b9c01f254c87312e731344d84c46be495ac0432d674dab3ba2442",
+  "gmp-6.3.0-2-x86_64.pkg.tar.zst": "f84536138e618d47a1df2da83916cfebbd449f159ffad52f994a71060a41cf34",
+  "libiconv-1.18-2-x86_64.pkg.tar.zst": "828d209789099017dc6b2eeaf898a949b3a19f80116d8d6e9e34e8c452ce77a9",
+  "libiconv-1.19-1-x86_64.pkg.tar.zst": "0fa55ea2a6ccf97cf8c58b24b2615815e15e16e6e4e888091c263c2c83c5313d",
+  "libintl-0.22.5-1-x86_64.pkg.tar.zst": "336d66b9d95cf9c1804958f8e260762a3e83bf158ed5981f783bc772a31073cf",
+  "msys2-keyring-1~20261203-1-any.pkg.tar.zst": "6a06d25ea320bb9626aec103f63383c975e12434b56f3846cc88f665a3cac431",
+  "msys2-runtime-3.6.10-7-x86_64.pkg.tar.zst": "086e91ed1a4ac0ecd20c74aacde257ef684dc67ad50908bdea1a1ebf02e03870"
+}

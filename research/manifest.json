@@ -1,0 +1,56 @@
+{
+  "builds": {
+    "probe1.exe": "dd1bb1aa0886736f16f618c0aea88bcee817ab23c0ea7718f3206a33e219a402",
+    "probe2.exe": "dc69b01d27b0cb327682bb28a74f3b77137fa733fcf9303b6341affd72a7cc92",
+    "sensor1.dll": "13231c9ee12b50bc3159ab1d3239e3f18e696dd443ec890e78d26e13884c8adf",
+    "sensor2.dll": "8fd0b411b677fdd2856e232e5aacd773750c45c432d8cd5921d72a6f2da3a5ba",
+    "sensor3.dll": "4e1966a4ffceac2c0a158c8e9e3d10b1cf09ff492a032cac299819393fc30e56",
+    "sensor4.dll": "5b18c641f2e653c7699a5e5edfadd85ac2bb2d4ba1fc90091ae4ee3d11660879"
+  },
+  "scores": {
+    "static_imports": {
+      "tp": 18,
+      "fp": 12,
+      "tn": 24,
+      "fn": 0,
+      "unknown": 0,
+      "precision": 0.6,
+      "recall": 1.0,
+      "false_positive_rate": 0.3333333333333333
+    },
+    "frozen_v1": {
+      "tp": 18,
+      "fp": 6,
+      "tn": 30,
+      "fn": 0,
+      "unknown": 0,
+      "precision": 0.75,
+      "recall": 1.0,
+      "false_positive_rate": 0.16666666666666666
+    },
+    "versioned": {
+      "tp": 18,
+      "fp": 0,
+      "tn": 36,
+      "fn": 0,
+      "unknown": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "false_positive_rate": 0.0
+    }
+  },
+  "repeats": 3,
+  "imports": {
+    "probe1.exe": [
+      "kernel32.dll",
+      "sensor1.dll"
+    ],
+    "probe2.exe": [
+      "kernel32.dll",
+      "sensor1.dll"
+    ]
+  },
+  "source": "Own-process snapshot, project DLLs only",
+  "wall_ms": 15546.74,
+  "csv_sha256": "16e86bb559705ba4f03bd201002a45f983b9c67d476fa98c9101e31df350e344"
+}

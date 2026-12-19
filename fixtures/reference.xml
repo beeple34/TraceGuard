@@ -1,0 +1,6 @@
+<Events xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+<!-- Synthetic reference data for parser tests. -->
+<Event><System><Provider Name="Microsoft-Windows-Sysmon"/><EventID>7</EventID><EventRecordID>1</EventRecordID><Computer>LAB</Computer></System><EventData>
+<Data Name="Image">C:\Lab\Demo.exe</Data><Data Name="ImageLoaded">C:\Lab\feature.dll</Data>
+<Data Name="Hashes">SHA256=aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa</Data></EventData></Event>
+</Events>

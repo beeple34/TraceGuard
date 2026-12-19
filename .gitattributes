@@ -1,0 +1,4 @@
+# Dataset verifiers check the original bytes, including line endings.
+/research/*.jsonl -text
+/research/*.json -text
+/research/*.csv -text

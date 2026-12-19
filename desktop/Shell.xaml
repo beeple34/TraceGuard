@@ -1,0 +1,128 @@
+<Window xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+ Title="TraceGuard  •  Research workspace" Width="1240" Height="794" MinWidth="990" MinHeight="635"
+ WindowStartupLocation="CenterScreen" Background="#F3F6F9" FontFamily="Segoe UI" Foreground="#162C40" UseLayoutRounding="True">
+ <Window.Resources>
+  <Style TargetType="Button">
+   <Setter Property="Foreground" Value="#193850"/><Setter Property="Background" Value="#E3ECF2"/>
+   <Setter Property="Padding" Value="14,9"/><Setter Property="Cursor" Value="Hand"/><Setter Property="FontWeight" Value="SemiBold"/>
+   <Setter Property="Template"><Setter.Value><ControlTemplate TargetType="Button">
+    <Border Name="Surface" Background="{TemplateBinding Background}" CornerRadius="6" Padding="{TemplateBinding Padding}">
+     <ContentPresenter VerticalAlignment="Center" HorizontalAlignment="{TemplateBinding HorizontalContentAlignment}"/>
+    </Border>
+    <ControlTemplate.Triggers>
+     <Trigger Property="IsMouseOver" Value="True"><Setter TargetName="Surface" Property="Opacity" Value=".78"/></Trigger>
+     <Trigger Property="IsPressed" Value="True"><Setter TargetName="Surface" Property="Opacity" Value=".60"/></Trigger>
+     <Trigger Property="IsEnabled" Value="False"><Setter TargetName="Surface" Property="Opacity" Value=".5"/></Trigger>
+    </ControlTemplate.Triggers>
+   </ControlTemplate></Setter.Value></Setter>
+  </Style>
+  <Style x:Key="Nav" TargetType="Button" BasedOn="{StaticResource {x:Type Button}}">
+   <Setter Property="HorizontalContentAlignment" Value="Left"/><Setter Property="Background" Value="#193346"/><Setter Property="Foreground" Value="#E0ECF3"/>
+   <Setter Property="Margin" Value="0,0,0,5"/><Setter Property="FontSize" Value="13"/>
+  </Style>
+  <Style TargetType="TextBox">
+   <Setter Property="Padding" Value="8,6"/><Setter Property="BorderBrush" Value="#DBE3EB"/><Setter Property="Foreground" Value="#233C51"/>
+   <Setter Property="VerticalContentAlignment" Value="Center"/>
+  </Style>
+  <Style TargetType="ListBoxItem">
+   <Setter Property="HorizontalContentAlignment" Value="Stretch"/><Setter Property="Padding" Value="0"/>
+   <Setter Property="Template"><Setter.Value><ControlTemplate TargetType="ListBoxItem">
+    <Border Background="{TemplateBinding Background}" CornerRadius="5" Name="Bg"><ContentPresenter/></Border>
+    <ControlTemplate.Triggers>
+     <Trigger Property="IsMouseOver" Value="True"><Setter TargetName="Bg" Property="Background" Value="#168399AE"/></Trigger>
+     <Trigger Property="IsSelected" Value="True"><Setter TargetName="Bg" Property="Background" Value="#3444B3AD"/></Trigger>
+    </ControlTemplate.Triggers>
+   </ControlTemplate></Setter.Value></Setter>
+  </Style>
+ </Window.Resources>
+ <Grid Background="#F3F6F9">
+  <Grid.ColumnDefinitions><ColumnDefinition Width="222"/><ColumnDefinition/></Grid.ColumnDefinitions>
+  <Border Background="#102636" Padding="16,24,16,15">
+   <DockPanel>
+    <StackPanel DockPanel.Dock="Top">
+     <StackPanel Orientation="Horizontal" Margin="4,0,0,28">
+      <Viewbox Width="31" Height="35"><Canvas Width="32" Height="36">
+       <Path Data="M 2 6 L 16 1 L 30 6 L 30 18 Q 29 28 16 34 Q 3 28 2 18 Z" Stroke="#55DEBA" StrokeThickness="2.6"/>
+       <Path Data="M 5 18 L 11 18 L 14 12 L 18 23 L 21 17 L 27 17" Stroke="#55DEBA" StrokeThickness="2.4"/>
+      </Canvas></Viewbox>
+      <TextBlock Text="TraceGuard" Foreground="White" FontSize="23" FontWeight="SemiBold" Margin="10,0,0,0" VerticalAlignment="Center"/>
+     </StackPanel>
+     <TextBlock Text="RESEARCH" Foreground="#8DA8B8" FontSize="10" FontWeight="Bold" Margin="5,0,0,10"/>
+     <Button Name="Study" Style="{StaticResource Nav}" Background="#58DBBB" Foreground="#102C32" Content="▶    Run study"/>
+     <Button Name="Logs" Style="{StaticResource Nav}" Content="Logs Sysmon"/>
+     <Button Name="Example" Style="{StaticResource Nav}" Content="Example Sysmon"/>
+     <Button Name="Inspect" Style="{StaticResource Nav}" Content="Inspect PE"/>
+     <Button Name="Compare" Style="{StaticResource Nav}" Content="Compare builds"/>
+     <Button Name="Crash" Style="{StaticResource Nav}" Content="Crash analysis"/>
+     <TextBlock Text="HISTORY" Foreground="#8DA8B8" FontSize="10" FontWeight="Bold" Margin="5,22,0,9"/>
+    </StackPanel>
+    <TextBlock DockPanel.Dock="Bottom" Text="●   Local   /   x64     v1.0" Foreground="#8AC7BC" Margin="6,14,0,0" FontSize="11"/>
+    <ListBox Name="History" Background="Transparent" BorderThickness="0" ScrollViewer.HorizontalScrollBarVisibility="Disabled">
+     <ListBox.ItemTemplate><DataTemplate><StackPanel Margin="7,6">
+      <TextBlock Text="{Binding Title}" Foreground="#DFEBF1" TextTrimming="CharacterEllipsis" FontWeight="SemiBold"/>
+      <TextBlock Text="{Binding Caption}" Foreground="#9CB6C6" Margin="0,3,0,0" FontSize="11"/>
+     </StackPanel></DataTemplate></ListBox.ItemTemplate>
+    </ListBox>
+   </DockPanel>
+  </Border>
+  <Grid Grid.Column="1" Margin="25,22,25,14">
+   <Grid.RowDefinitions><RowDefinition Height="Auto"/><RowDefinition Height="Auto"/><RowDefinition Height="Auto"/><RowDefinition/><RowDefinition Height="Auto"/></Grid.RowDefinitions>
+   <DockPanel>
+    <Button Name="Export" DockPanel.Dock="Right" VerticalAlignment="Center" Background="#126F69" Foreground="White" Content="Export report   ↗"/>
+    <StackPanel Margin="0,0,12,0">
+     <TextBlock Name="Kicker" Text="LAB   /   TRACEGUARD" Foreground="#10756F" FontSize="11" FontWeight="Bold"/>
+     <TextBlock Name="Heading" Text="Module loads Windows" FontSize="26" FontWeight="SemiBold" TextTrimming="CharacterEllipsis" Margin="0,4"/>
+     <TextBlock Name="Summary" Text="Select a study on the left" Foreground="#546D81" FontSize="13" TextWrapping="Wrap"/>
+    </StackPanel>
+   </DockPanel>
+   <UniformGrid Name="Metrics" Grid.Row="1" Rows="1" Margin="0,17,-10,15"/>
+   <DockPanel Grid.Row="2" Margin="0,0,0,10">
+    <TextBox Name="Search" DockPanel.Dock="Right" Width="170" ToolTip="Search title, status and description"/>
+    <TextBlock Text="Search" Foreground="#637888" DockPanel.Dock="Right" VerticalAlignment="Center" Margin="0,0,10,0"/>
+    <Button Name="All" Content="All" Background="#D3E5ED" Margin="0,0,5,0" DockPanel.Dock="Left"/>
+    <Button Name="Alerts" Content="Review" Margin="0,0,5,0" DockPanel.Dock="Left"/>
+    <TextBlock Name="Count" Foreground="#637888" VerticalAlignment="Center" Margin="10,0,0,0"/>
+   </DockPanel>
+   <Grid Grid.Row="3">
+    <Grid.ColumnDefinitions><ColumnDefinition Width="1.25*"/><ColumnDefinition Width="12"/><ColumnDefinition Width="*"/></Grid.ColumnDefinitions>
+    <Border Background="White" CornerRadius="9" Padding="9">
+     <DockPanel>
+      <TextBlock DockPanel.Dock="Top" Text="Observations" FontSize="16" FontWeight="SemiBold" Margin="9,5,0,9"/>
+      <ListBox Name="Rows" BorderThickness="0" Background="Transparent" ScrollViewer.HorizontalScrollBarVisibility="Disabled" VirtualizingPanel.VirtualizationMode="Recycling">
+       <ListBox.ItemTemplate><DataTemplate>
+        <Border BorderBrush="#E7EDF2" BorderThickness="0,0,0,1" Padding="9,8">
+         <DockPanel>
+          <Border DockPanel.Dock="Right" Background="{Binding Tint}" Padding="8,4" CornerRadius="5" VerticalAlignment="Center">
+           <TextBlock Text="{Binding Status}" Foreground="{Binding Ink}" FontWeight="SemiBold" FontSize="11"/>
+          </Border>
+          <StackPanel Margin="0,0,8,0"><TextBlock Text="{Binding Title}" FontWeight="SemiBold" FontSize="13" TextTrimming="CharacterEllipsis"/>
+           <TextBlock Text="{Binding Caption}" Foreground="#567285" FontSize="11" Margin="0,4,0,0" TextTrimming="CharacterEllipsis"/>
+          </StackPanel>
+         </DockPanel>
+        </Border>
+       </DataTemplate></ListBox.ItemTemplate>
+      </ListBox>
+     </DockPanel>
+    </Border>
+    <Border Grid.Column="2" Background="White" CornerRadius="9" Padding="14">
+     <DockPanel>
+      <WrapPanel DockPanel.Dock="Top" Margin="0,0,0,10">
+       <Button Name="Detail" Content="Details" Padding="10,7" Margin="0,0,5,4"/>
+       <Button Name="Evidence" Content="Method" Padding="10,7" Margin="0,0,5,4"/>
+       <Button Name="Notes" Content="Notes" Padding="10,7" Margin="0,0,0,4"/>
+      </WrapPanel>
+      <StackPanel Name="NoteBox" DockPanel.Dock="Bottom" Visibility="Collapsed">
+       <TextBox Name="Draft" AcceptsReturn="True" Height="72" MaxLength="8000" TextWrapping="Wrap" VerticalContentAlignment="Top" VerticalScrollBarVisibility="Auto" Margin="0,6"/>
+       <Button Name="Save" Content="Add note"/>
+      </StackPanel>
+      <TextBox Name="Text" IsReadOnly="True" Background="Transparent" VerticalContentAlignment="Top" BorderThickness="0" TextWrapping="Wrap"
+       FontFamily="Consolas" Padding="1" FontSize="13" VerticalScrollBarVisibility="Auto"/>
+     </DockPanel>
+    </Border>
+   </Grid>
+   <StackPanel Grid.Row="4"><ProgressBar Name="Progress" Height="3" Margin="0,8,0,0" Visibility="Hidden" Foreground="#18AE94"/>
+    <TextBlock Name="Status" Margin="0,5,0,0" Foreground="#4D6B80" TextTrimming="CharacterEllipsis"/>
+   </StackPanel>
+  </Grid>
+ </Grid>
+</Window>

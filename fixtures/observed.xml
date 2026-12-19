@@ -1,0 +1,15 @@
+<Events xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+<!-- Synthetic observations. No live telemetry. -->
+<Event><System><Provider Name="Microsoft-Windows-Sysmon"/><EventID>7</EventID><EventRecordID>2</EventRecordID><Computer>LAB</Computer></System><EventData>
+<Data Name="Image">C:\Lab\Demo.exe</Data><Data Name="ImageLoaded">C:\Lab\feature.dll</Data>
+<Data Name="Hashes">SHA256=aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa</Data><Data Name="SignatureStatus">Unavailable</Data></EventData></Event>
+<Event><System><Provider Name="Microsoft-Windows-Sysmon"/><EventID>7</EventID><EventRecordID>3</EventRecordID><Computer>LAB</Computer></System><EventData>
+<Data Name="Image">C:\Lab\Demo.exe</Data><Data Name="ImageLoaded">C:\Lab\feature.dll</Data>
+<Data Name="Hashes">SHA256=bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb</Data><Data Name="SignatureStatus">Unavailable</Data></EventData></Event>
+<Event><System><Provider Name="Microsoft-Windows-Sysmon"/><EventID>7</EventID><EventRecordID>4</EventRecordID><Computer>LAB</Computer></System><EventData>
+<Data Name="Image">C:\Lab\Demo.exe</Data><Data Name="ImageLoaded">C:\Lab\extra.dll</Data>
+<Data Name="Hashes">SHA256=cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc</Data><Data Name="SignatureStatus">Unavailable</Data></EventData></Event>
+<Event><System><Provider Name="Microsoft-Windows-Sysmon"/><EventID>7</EventID><EventRecordID>5</EventRecordID><Computer>LAB</Computer></System><EventData>
+<Data Name="Image">C:\Lab\Demo.exe</Data><Data Name="ImageLoaded">C:\Lab\feature.dll</Data>
+<Data Name="Hashes"></Data><Data Name="SignatureStatus">Unavailable</Data></EventData></Event>
+</Events>

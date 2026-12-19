@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; base-uri 'none'; frame-src 'none'">
+<title>TraceGuard</title>
+<link rel="stylesheet" href="style.css"><link rel="stylesheet" href="pro.css">
+<script defer src="design.js"></script><script defer src="app.js"></script><script defer src="pro.js"></script>
+</head>
+<body>
+<aside>
+  <div class="brand"><svg viewBox="0 0 32 32" width="27" height="27" fill="currentColor" aria-hidden="true"><path d="M1 4h30l-4 6H14l-4 6H3l4-6H1zM17 13h8L15 29H7z"/></svg><strong>TraceGuard</strong></div>
+  <div class="project"><select id="project" aria-label="Project"></select></div>
+  <nav id="nav"></nav>
+  <nav id="utility"></nav>
+</aside>
+<main>
+  <header>
+    <button id="collapse" data-a="collapse" aria-label="Sidebar"></button>
+    <div id="tabStrip"><div id="tabs"></div><label id="tabPicker" hidden><select id="openTabs"></select></label></div>
+    <button id="palette" data-a="palette"></button>
+    <div id="caption">
+      <button data-command="minimize" aria-label="Minimize">&#xE921;</button>
+      <button data-command="maximize" aria-label="Maximize">&#xE922;</button>
+      <button data-command="close" aria-label="Close">&#xE8BB;</button>
+    </div>
+  </header>
+  <div id="dock"><section id="screen"></section><section id="pinned" hidden></section></div>
+</main>
+<footer><span id="statusline"></span><span id="busy" hidden>Processing…</span></footer>
+<div id="toast" role="status" hidden></div><dialog id="modal"></dialog>
+</body></html>
