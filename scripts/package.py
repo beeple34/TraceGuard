@@ -8,6 +8,7 @@ OUT.mkdir(exist_ok=True)
 from importlib.metadata import distributions
 
 common=['README.md','RESEARCH.md','SECURITY.md','RELEASE.md','traceguard.py','analysis.lock',
+        'LICENSE','docs/overview.png','docs/sysmon.png',
         'scripts/research.py','scripts/verify_series.py','scripts/packages.lock.json',
         'research/manifest.json','research/observations.csv','research/series.jsonl','research/series.imports.json',
         'research/UPDATE-DRIFT.md','research/FALSE-POSITIVES.md',
